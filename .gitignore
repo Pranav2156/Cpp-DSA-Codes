@@ -1,0 +1,38 @@
+# Compiled executables & object files
+*.exe
+*.out
+*.app
+*.elf
+*.o
+*.obj
+*.ko
+*.gch
+*.pch
+*.dSYM/
+*.pdb
+*.ilk
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Existing binaries without standard extensions
+4SumProblem18/4sumProb18
+SubSet Problems Recursion/Prob78.Subset1
+
+# Code Runner & temporary files
+tempCodeRunnerFile.*
+*.tmp
+*.bak
+*.swp
+*~
+
+# Editor / IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
